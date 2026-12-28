@@ -2,7 +2,7 @@
 <img src="banner.svg" alt="Aseel Dar Assi - Computer Engineer" width="100%">
 </p>
 
-<h2>💻 Technologies &amp; Tools</h2>
+<h2> </h2>
 
 <p align="center">
 <img src="https://img.shields.io/badge/Python-5C1A2B?style=for-the-badge&logo=python&logoColor=F1DDCF" alt="Python">
