@@ -12,8 +12,6 @@
 <img src="https://img.shields.io/badge/C-5C1A2B?style=for-the-badge&logo=c&logoColor=F1DDCF" alt="C">
 <img src="https://img.shields.io/badge/HTML5-7B2D43?style=for-the-badge&logo=html5&logoColor=F1DDCF" alt="HTML5">
 <img src="https://img.shields.io/badge/CSS3-9C5266?style=for-the-badge&logo=css3&logoColor=F1DDCF" alt="CSS3">
-<img src="https://img.shields.io/badge/Git-B5747E?style=for-the-badge&logo=git&logoColor=F1DDCF" alt="Git">
-<img src="https://img.shields.io/badge/GitHub-5C1A2B?style=for-the-badge&logo=github&logoColor=F1DDCF" alt="GitHub">
 </p>
 
 <p align="center"><em>Keep learning. Keep growing. ♡</em></p>
